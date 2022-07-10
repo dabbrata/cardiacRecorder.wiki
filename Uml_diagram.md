@@ -1,1 +1,1 @@
-https://github.com/dabbrata/cardiacRecorder/blob/master/images/UML%20Diagram%20.jpg
+![Uml diagram of cardiac recorder](https://github.com/dabbrata/cardiacRecorder/blob/master/images/UML%20Diagram%20.jpg)
